@@ -1,0 +1,94 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 960px;
+  margin: 40px auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+h1 {
+  text-align: center;
+  color: #2E8B57;
+  margin-bottom: 30px;
+  font-size: 1.8em;
+}
+
+form fieldset {
+  border: none;
+  margin-bottom: 25px;
+}
+
+legend {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #2E8B57;
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1em;
+  transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #2E8B57;
+  outline: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+button {
+  background-color: #2E8B57;
+  color: white;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1em;
+  cursor: pointer;
+  display: block;
+  margin: 0 auto;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #246b45;
+  transform: scale(1.03);
+}
+
+.resultado {
+  margin-top: 30px;
+  padding: 20px;
+  background-color: #e6ffe6;
+  border-left: 6px solid #2E8B57;
+  font-size: 1.1em;
+  white-space: pre-line;
+  border-radius: 6px;
+}
+#graficoPizza {
+  max-width: 250px;
+  margin: 20px auto;
+  display: block;
+}
